@@ -1,4 +1,4 @@
-# Agent Skills (A4 Print · PT-PT · Deductive Puzzles)
+# Agent Skills (A4 Print · PT-PT · Deductive Puzzles · Ethical EdTech Growth)
 
 Focused, lightweight skills following the [Agent Skills](https://agentskills.io) standard (`skills/<name>/SKILL.md`), compatible with Antigravity, Claude Code, Cursor, Codex, and Gemini CLI.
 
@@ -16,6 +16,7 @@ Or install individual skills:
 npx skills add ChainPainPT/agent-skills --skill a4-print-design
 npx skills add ChainPainPT/agent-skills --skill humanizer-pt
 npx skills add ChainPainPT/agent-skills --skill murdle-mystery-deduction
+npx skills add ChainPainPT/agent-skills --skill edtech-growth-aso
 ```
 
 ## Included Skills
@@ -25,6 +26,7 @@ npx skills add ChainPainPT/agent-skills --skill murdle-mystery-deduction
 | [`a4-print-design`](./skills/a4-print-design/SKILL.md) | EN | A4 print layout rules (`210×297 mm`, `18 mm` binder margin), black-and-white photocopier survival, low cognitive load visual primitives, and `@media print` hygiene. |
 | [`humanizer-pt`](./skills/humanizer-pt/SKILL.md) | PT-PT | Removes AI writing tics in European Portuguese (`pt-PT`, AO90), enforces strict `pt-PT` vs. `pt-BR` vocabulary, and translates technical teacher jargon into natural language for families and children. |
 | [`murdle-mystery-deduction`](./skills/murdle-mystery-deduction/SKILL.md) | EN | Designs printable `3×3` and `4×4` deductive mystery worksheets, playful vault ciphers, cooperative classroom roles, and unique-solution mathematical verification (`validSolutions.length === 1`). |
+| [`edtech-growth-aso`](./skills/edtech-growth-aso/SKILL.md) | EN | Ethical EdTech growth & Google Play ASO (Families Policy, Teacher Approved, Parental Gate, 72h billing rule, EU VAT + 15% one-time pricing, and Zero-PII/GDPR `< 13` retention) with progressive disclosure in [`references/`](./skills/edtech-growth-aso/references/). |
 
 ## Companion Templates
 
