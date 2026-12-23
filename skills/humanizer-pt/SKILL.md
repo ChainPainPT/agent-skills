@@ -86,3 +86,16 @@ Reserva siglas e termos técnicos (`AE`, `PASEO`, `DUA`, `DL 54/2018`, `ModA`, `
 - [ ] Todos os números ordinais de ano levam ponto abreviativo (**`1.º Ciclo`**, **`3.º Ano`**, **`4.º Ano`**)?
 - [ ] As frases têm sujeito e verbo claros, sem orações penduradas no fim?
 - [ ] Se o texto for para crianças ou famílias, está 100% livre de siglas docentes (`DUA`, `AE`, `ModA`, `Zero-PII`) e mantém tratamento uniforme?
+
+---
+
+## 6. Validação Automática (`scripts/lint-pt.mjs`)
+
+Após redigir uma ficha, texto de interface ou guia para famílias, executa o linter determinístico (zero dependências Node.js):
+
+```bash
+node skills/humanizer-pt/scripts/lint-pt.mjs caminho/do/ficheiro.md --audience=family
+```
+
+- Usar `--audience=family` em materiais para alunos ou encarregados de educação (bloqueia siglas docentes como `DUA`, `PASEO`, `Zero-PII` e tiques de IA).
+- Omitir a flag em documentação interna para professores.
