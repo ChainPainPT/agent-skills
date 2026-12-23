@@ -69,7 +69,18 @@ Reserva siglas e termos técnicos (`AE`, `PASEO`, `DUA`, `DL 54/2018`, `ModA`, `
 
 ---
 
-## 4. Checklist Rápida Antes de Entregar Texto
+## 4. Exemplos Rápidos (Antes → Depois)
+
+- **Antes (IA + jargão):** *"Além disso, esta atividade desempenha um papel crucial na aprendizagem significativa, promovendo assim o pensamento crítico."*
+  **Depois (natural):** *"Este exercício ajuda o aluno a comparar pistas antes de escolher a resposta."*
+- **Antes (narrativa infantil artificial):** *"Com certeza! Vamos mergulhar numa jornada fascinante para desvendar o mistério!"*
+  **Depois (concreto):** *"O cadeado tinha um papel dobrado por baixo. Abre a ficha e descobre quem lá esteve."*
+- **Antes (para famílias com sigla e `pt-BR`):** *"O app usa DUA e Zero-PII, ajudando seu filho na tela do celular."*
+  **Depois (PT-PT claro):** *"A aplicação funciona sem conta, sem dados pessoais e sem anúncios, mesmo no telemóvel."*
+
+---
+
+## 5. Checklist Rápida Antes de Entregar Texto
 
 - [ ] Lido em voz alta numa sala de professores em Portugal, soa natural?
 - [ ] Todos os números ordinais de ano levam ponto abreviativo (**`1.º Ciclo`**, **`3.º Ano`**, **`4.º Ano`**)?

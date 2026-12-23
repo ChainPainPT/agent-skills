@@ -19,9 +19,16 @@ Mix or sequence up to three complementary mechanics on a single A4 worksheet:
 - Short path, map, or classroom/school floor plan with coordinates (`A1–D4`) where students gather 2–3 visual clues feeding directly into Stage 2.
 
 ### Stage 2 — Deductive Logic Matrix (`3×3` or `4×4`)
-- **Beginner (Ages 7–8):** `3×3` grid (3 suspects × 3 locations × 3 objects).
-- **Advanced (Ages 8–10):** `4×4` grid (4 suspects × 4 locations × 4 objects) with strict one-to-one mapping (1 suspect ↔ 1 location ↔ 1 object).
-- **4 to 6 balanced clues:**
+Calibrate grid size and clue complexity to the target grade before writing clues:
+
+| Grade (Ages) | Grid Size | Clues | Max Negative (`neq`) | Max Indirect / Cross-Curricular | Lying Suspect (`xor`) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Grade 1** (6–7) | `3×3` (2 categories) | 3–4 | 1 | 0–1 (visual/direct) | No |
+| **Grade 2** (7–8) | `3×3` (3 categories) | 4 | 2 | 1 | No |
+| **Grade 3** (8–9) | `3×3` or `4×4` | 4–5 | 2–3 | 1–2 | Optional (explicit rule) |
+| **Grade 4** (9–10) | `4×4` (3 categories) | 5–6 | 3 | 2 | Optional (`xor`, explicit rule) |
+
+- **Balanced clue mix:**
   - Direct exclusion (*"Inês was neither in the library nor in the courtyard"*);
   - Indirect link (*"Whoever visited the science lab left the blue magnifying glass behind"*);
   - Cross-curricular clue (math, language, or geography: e.g., perimeter, multiples, word class, cardinal directions);
@@ -31,11 +38,16 @@ Mix or sequence up to three complementary mechanics on a single A4 worksheet:
 - Simple anagram, vowel number code (`1=a, 2=e, 3=i, 4=o, 5=u`), classroom Caesar cipher (`+1` or `+2`), or a `5×5` Polybius coordinate grid to unlock the final vault code.
 
 ## 3. Mandatory Mathematical Verification (Deductive Fair-Play)
-1. **Verify before writing flavor text:** check by exhaustive enumeration (or a small constraint-solver test over all permutations) that the clue set admits **exactly 1 valid solution** (`validSolutions.length === 1`).
-   - `0` solutions = accidental contradiction;
-   - `≥ 2` solutions = ambiguous puzzle (missing constraint).
+1. **Verify with the bundled solver before writing flavor text:** run [`scripts/validate.mjs`](./scripts/validate.mjs) (zero-dependency Node.js) with JSON via CLI argument or stdin. The puzzle is only valid when it returns `solutionCount: 1` (exit code `0`).
+   - Supported clue types: `eq`, `neq`, `and`, `or`, `xor`, `not`, `atMostOne`.
+   - `0` solutions = accidental contradiction; `≥ 2` solutions = ambiguous puzzle (tighten clues).
+
+   ```bash
+   node skills/murdle-mystery-deduction/scripts/validate.mjs '{"categories":{"person":["Ana","Bruno","Clara"],"place":["Library","Lab","Yard"],"item":["Book","Lens","Whistle"]},"clues":[{"type":"eq","a":["person","Ana"],"b":["place","Library"]},{"type":"neq","a":["person","Bruno"],"b":["item","Lens"]},{"type":"eq","a":["place","Lab"],"b":["item","Lens"]},{"type":"neq","a":["person","Clara"],"b":["place","Yard"]},{"type":"eq","a":["person","Bruno"],"b":["item","Whistle"]}]}'
+   ```
+
 2. **Reverse construction:** start from the unique solution, write the step-by-step proof chain (*Step 1 → Step 2 → Conclusion*), and only then draft the story clues.
-3. **Zero unfair red herrings:** if an advanced case includes a false statement, state the rule explicitly (*"Exactly one suspect is lying"*) so fair-play holds.
+3. **Zero unfair red herrings:** if an advanced case includes a false statement, state the rule explicitly (*"Exactly one suspect is lying"*) and model it with `xor`.
 
 ## 4. Cooperative Classroom Roles (Groups of 4)
 Assign rotating team roles during group investigations:

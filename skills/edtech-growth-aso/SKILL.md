@@ -6,6 +6,8 @@ description: >-
 
 # EdTech Growth & ASO (Zero-PII · Families Policy · One-Time Purchase)
 
+> **Last verified:** `2026-12` — Google Play *Families Policy*, *Teacher Approved*, Billing Library v7/v8+ (72-hour `acknowledgePurchase()` rule), and EU VAT/15% service fee tier change periodically. Re-verify current Play Console rules before submitting.
+
 Modular orchestrator for growing and monetizing children's educational products on Google Play and the web without violating Google Play's **Families Policy**, **Teacher Approved** guidelines, or **GDPR (`< 13`) / COPPA** privacy rules.
 
 ## Rule 0 — Mandatory Audience Gate (Before Writing a Single Line)
